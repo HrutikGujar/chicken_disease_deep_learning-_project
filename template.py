@@ -2,11 +2,6 @@ import os
 from pathlib import Path
 import logging
 
-os.chdir(os.path.dirname(os.path.abspath(__file__)))
-
-print("✅ TEMPLATE SCRIPT STARTED")
-print("📁 WORKING DIRECTORY:", os.getcwd())
-
 
 logging.basicConfig(level=logging.INFO, format='[%(asctime)s]: %(message)s:')
 
